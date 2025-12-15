@@ -1,0 +1,54 @@
+# ======================
+# Node.js
+# ======================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ======================
+# Environment variables
+# ======================
+.env
+.env.*
+!.env.example
+
+# ======================
+# Prisma
+# ======================
+prisma/dev.db
+prisma/dev.db-journal
+prisma/migrations/
+
+# Prisma engines & cache (auto-generated)
+.prisma/
+node_modules/.prisma/
+
+# ======================
+# Build / output
+# ======================
+dist/
+build/
+out/
+
+# ======================
+# Logs
+# ======================
+logs/
+*.log
+
+# ======================
+# OS / Editor
+# ======================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ======================
+# Misc
+# ======================
+coverage/
+.cache/
+.tmp/
